@@ -55,7 +55,7 @@ function ProjectRowCard({ project }: { project: Project }) {
   return (
     <Link
       href={`/projects/${project.slug}`}
-      className="group flex gap-4 sm:gap-5"
+      className="group flex h-full gap-4 sm:gap-5"
     >
       <ProjectThumb project={project} />
       <div className="flex min-w-0 flex-1 flex-col justify-between gap-3 py-0.5">
@@ -191,7 +191,7 @@ export function WorkArchive({ projects }: { projects: Project[] }) {
         {filtered.length > 0 ? (
           <div className="grid gap-4 p-4 md:gap-5 md:p-5 lg:grid-cols-3">
             {filtered.map((project) => (
-              <div key={project.slug}>
+              <div key={project.slug} className="h-full">
                 <ProjectRowCard project={project} />
               </div>
             ))}

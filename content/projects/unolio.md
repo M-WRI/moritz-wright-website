@@ -12,8 +12,8 @@ tags:
   - Localization
 year: 2026
 featured: true
-image: /images/unolio/thumb.jpg
-heroImage: /images/unolio/cover.jpg
+image: /images/unolio/tile.jpg
+heroImage: /images/unolio/hero.jpg
 imageFit: contain
 imageBg: "#0c0a1a"
 github:
